@@ -26,5 +26,6 @@
         "VMC"
     ],
     "use_stop_code_for_stop_id_TODO": true,
-    "service_id_cleanup_regex": "^\\d{6}-(MULTI)-|-\\d{2}(-|$)"
+    "service_id_cleanup_regex_old": "^\\d{6}-(MULTI)-|-\\d{2}(-|$)",
+    "service_id_cleanup_regex": "^\\d{4}|-(MULTI)-|-\\d{2}(-|$)"
 }
